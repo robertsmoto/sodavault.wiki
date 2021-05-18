@@ -1,3 +1,4 @@
+# Welcome
 SODAvault is an inventory management system with easy-to-use endpoints. It is built for clicks-and-mortar store owners who desire to centralize their inventory management processes. SODAvault eliminates the incessant duplication of work that has been traditionally accepted when operating a variety of warehouses, retail locations and e-shops.
 
 SODA is an acronym for Source Of DAta. It's the essence of our product SODAvault -- to have a 'truthful' source of your data. That's not to say that your inventory data won't be duplicated, and there are good reasons to do so. Here are two:
