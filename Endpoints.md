@@ -1,5 +1,6 @@
 # Endpoints
 
-## Endpoint 1
+## GraphQL
+https://sodavault/graphql/
 
 ## Endpoint 2 ...
